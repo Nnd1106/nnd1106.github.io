@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Niranjan Desai — Finance &amp; Analytics</title>
-<meta name="description" content="Niranjan Desai — MBA Finance, equity research background. Twelve interactive tools across finance, strategy simulation, and career prep — multi-asset portfolio construction, deal valuation (DCF, LBO, M&amp;A), an automated DCF modeling API, independent model validation, portfolio risk dashboards, and market simulators." />
+<meta name="description" content="Niranjan Desai — MBA Finance, equity research background. Thirteen interactive tools across finance, strategy simulation, and career prep — multi-asset portfolio construction, deal valuation (DCF, LBO, M&amp;A), an automated DCF modeling API, a RAG-based equity research copilot, independent model validation, portfolio risk dashboards, and market simulators." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2305070b'/%3E%3Cpath d='M20 70 L40 40 L55 55 L80 25' stroke='%2300f0ff' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -28,13 +28,13 @@
     <p class="bio">
       MBA in Finance with a background in equity research at a leading credit rating and
       research institution. I build interactive analytics tools that combine markets and
-      business domain expertise with hands-on software development — an eleven-tool portfolio
+      business domain expertise with hands-on software development — a thirteen-tool portfolio
       spanning portfolio construction, deal valuation, model validation, risk, strategy simulation, and career-prep.
     </p>
 
     <div class="hero-stats">
       <div class="stat">
-        <span class="stat-value">12</span>
+        <span class="stat-value">13</span>
         <span class="stat-label">Live Tools</span>
       </div>
       <span class="stat-divider" aria-hidden="true"></span>
@@ -69,7 +69,7 @@
       <h3 class="category-heading">
         <span class="cat-dot" aria-hidden="true"></span>
         Finance &amp; Valuation
-        <span class="category-count">08</span>
+        <span class="category-count">09</span>
       </h3>
       <div class="project-grid">
 
@@ -95,6 +95,34 @@
           <div class="card-footer">
             <a class="btn primary" href="https://nnd1106.github.io/financial-model-lab/" target="_blank" rel="noopener">Open the lab &rarr;</a>
             <span class="live-badge">LIVE · REAL BACKEND</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-kicker">RAG Assistant &middot; Financial Modeling &middot; Sentiment Analysis</div>
+          <h3>Equity Research Copilot</h3>
+          <p>
+            Enter any NSE/BSE-listed company and the tool fetches its actual annual report,
+            extracts the financial tables with a lightweight open-source table-detection model,
+            scans for red flags, runs a FinBERT/ModernBERT sentiment ensemble over the MD&amp;A,
+            and answers questions with a small local LLM over the report text (RAG) &mdash; or, in
+            Financial Model mode, builds a full linked 3-statement model with a DCF, comps,
+            sensitivity analysis, and a 10-chart dashboard. The pipeline needs more RAM than any
+            free host offers, so it runs on GitHub Actions' free infrastructure instead of a
+            hosted server; a small trigger API dispatches and tracks each run so you can watch
+            progress and download results straight from the browser.
+          </p>
+          <div class="tag-row">
+            <span class="tag">RAG Pipeline</span>
+            <span class="tag">Local LLM</span>
+            <span class="tag">Table Extraction</span>
+            <span class="tag">Sentiment Ensemble</span>
+            <span class="tag">3-Statement Model + DCF</span>
+            <span class="tag">GitHub Actions Backend</span>
+          </div>
+          <div class="card-footer">
+            <a class="btn primary" href="https://nnd1106.github.io/equity-research-copilot-ui/" target="_blank" rel="noopener">Run an analysis &rarr;</a>
+            <span class="live-badge">LIVE · GITHUB ACTIONS</span>
           </div>
         </article>
 
@@ -420,7 +448,7 @@
 </main>
 
 <footer class="footer-note">
-  <span>&copy; 2026 Niranjan Desai. Built with vanilla HTML/CSS/JS + Chart.js. Financial Model Lab also runs a private Python (FastAPI) backend.</span>
+  <span>&copy; 2026 Niranjan Desai. Built with vanilla HTML/CSS/JS + Chart.js. Financial Model Lab runs a private Python (FastAPI) backend; Equity Research Copilot runs its AI pipeline on GitHub Actions.</span>
   <span class="footer-links">
     <a href="https://github.com/Nnd1106" target="_blank" rel="noopener">GitHub</a>
     <a href="mailto:mr.niranjandesai@gmail.com">Email</a>
